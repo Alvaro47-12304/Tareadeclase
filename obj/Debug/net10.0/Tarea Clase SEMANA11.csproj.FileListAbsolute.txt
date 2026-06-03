@@ -1,0 +1,14 @@
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\bin\Debug\net10.0\Tarea Clase SEMANA11.exe
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\bin\Debug\net10.0\Tarea Clase SEMANA11.deps.json
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\bin\Debug\net10.0\Tarea Clase SEMANA11.runtimeconfig.json
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\bin\Debug\net10.0\Tarea Clase SEMANA11.dll
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\bin\Debug\net10.0\Tarea Clase SEMANA11.pdb
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.AssemblyInfoInputs.cache
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.AssemblyInfo.cs
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.dll
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\refint\Tarea Clase SEMANA11.dll
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.pdb
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\Tarea Clase SEMANA11.genruntimeconfig.cache
+C:\Users\UPN\Desktop\Tarea Clase SEMANA11\obj\Debug\net10.0\ref\Tarea Clase SEMANA11.dll

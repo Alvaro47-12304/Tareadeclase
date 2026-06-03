@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tarea Clase SEMANA11/1.0.0": {
+        "runtime": {
+          "Tarea Clase SEMANA11.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tarea Clase SEMANA11/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
